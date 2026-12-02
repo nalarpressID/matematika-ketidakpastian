@@ -1,0 +1,6 @@
+     kemampuan  nilai
+les
+0        -0.40  67.53
+1         0.47  74.98
+nilai ~ les             : koef les = 7.45  IK95% [6.53, 8.38]
+nilai ~ les + kemampuan : koef les = 2.22  IK95% [1.52, 2.92]

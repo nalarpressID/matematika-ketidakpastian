@@ -1,0 +1,4 @@
+rerata b1 = 2.4989 (sebenarnya 2,5)
+sd b1 dari simulasi = 0.2533
+rumus sigma/sqrt(Sxx) = 0.2560; rerata se taksiran = 0.2543
+cakupan IK 95% untuk beta1 = 0.953

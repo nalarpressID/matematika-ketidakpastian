@@ -1,0 +1,4 @@
+rerata kelas A = 72.8, kelas B = 68.1, selisih = 4.7
+simpangan baku selisih  : 2.55
+P(|selisih| >= 4 poin)  : 0.117
+P(|selisih| >= 2 poin)  : 0.442

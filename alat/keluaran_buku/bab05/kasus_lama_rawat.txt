@@ -1,0 +1,6 @@
+model         param   log-lik      AIC  P(X > 7)
+eksponensial      1   -361.82   725.63     0.182
+gamma             2   -323.26   650.53     0.114
+lognormal         2   -330.04   664.08     0.132
+empiris                                    0.093
+sebenarnya                                 0.119

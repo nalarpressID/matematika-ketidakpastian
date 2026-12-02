@@ -1,0 +1,20 @@
+      ses   jam  nilai
+les
+0   -0.29  7.74  67.96
+1    0.56  8.59  74.01
+
+                        M1     M2     M3
+Intercept            67.96  61.91  62.10
+les                   6.05   2.31   2.63
+ses                          3.34   3.92
+les:ses                            -1.45
+jam                          0.90   0.90
+sekolah[T.swasta]            1.34   1.33
+sekolah[T.madrasah]         -1.71  -1.67
+se(les)               0.51   0.47   0.49
+R^2                   0.11   0.39   0.40
+efek les bila ses = -1: 4.08
+efek les bila ses = +0: 2.63
+efek les bila ses = +1: 1.18
+
+VIF: sekolah[T.madrasah] 1.14, sekolah[T.swasta] 1.14, les 1.21, ses 1.34, jam 1.12

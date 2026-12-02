@@ -1,0 +1,5 @@
+rerata populasi (parameter) mu = 4.260
+   n   rerata 5 sampel berbeda              sebaran (sd) dari 2000 sampel
+  10   3.537  3.150  3.971  4.578  4.092   0.781
+ 100   4.223  3.864  4.597  4.014  4.919   0.254
+1000   4.325  4.188  4.190  4.329  4.230   0.080

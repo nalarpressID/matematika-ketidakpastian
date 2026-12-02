@@ -1,0 +1,10 @@
+rerata kedatangan/jam: 12.04, varians: 11.47
+ k   frekuensi relatif   Poisson pmf
+ 6              0.0198        0.0255
+ 9              0.0820        0.0874
+12              0.1176        0.1144
+15              0.0758        0.0724
+18              0.0268        0.0255
+P(N > 15) simulasi 0.1514, Poisson 0.1556
+bila laju naik ke 13/jam: P(N > 15) = 0.2364
+bila laju naik ke 14/jam: P(N > 15) = 0.3306

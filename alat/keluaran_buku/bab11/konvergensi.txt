@@ -1,0 +1,6 @@
+ langkah  penerimaan   rerata     ESS
+   0.005        0.94    6.476       8
+   0.150        0.50    7.380     970
+   3.000        0.04    7.316      73
+
+4 rantai dari titik awal 1, 4, 12, 30: rerata [7.342 7.358 7.333 7.314], R-hat = 1.0004

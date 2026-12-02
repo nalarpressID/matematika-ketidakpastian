@@ -1,0 +1,4 @@
+tanpa titik baru  : b1 = 2.337 (se 0.292), R^2 = 0.696
+dengan titik baru : b1 = 0.583 (se 0.247), R^2 = 0.161
+leverage titik baru = 0.740 (rerata leverage = 0.065)
+jarak Cook titik baru = 26.31; maksimum titik lain = 0.15

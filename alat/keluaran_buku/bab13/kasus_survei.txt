@@ -1,0 +1,13 @@
+pendidikan     0.044
+usia           0.000
+kota           0.000
+pengeluaran    0.000
+pendapatan     0.288
+
+pendapatan > 1.000 juta: 6 baris, mis. 6,850,000
+median pengeluaran, pendapatan terisi vs kosong: 3.88 vs 5.96 juta
+
+metode                 rerata pendapatan           IK 95%  koef. pendidikan           IK 95%
+kasus lengkap                       8.84     [8.40; 9.28]            0.0945   [0.083; 0.106]
+imputasi berganda                  10.13    [9.67; 10.58]            0.1029   [0.093; 0.113]
+data lengkap (acuan)               10.13                             0.0996

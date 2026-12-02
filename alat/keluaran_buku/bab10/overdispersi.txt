@@ -1,0 +1,3 @@
+cakupan IK 95% (Poisson         ): 0.567
+cakupan IK 95% (quasi-Poisson   ): 0.955
+cakupan IK 95% (binomial negatif): 0.953

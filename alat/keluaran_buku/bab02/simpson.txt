@@ -1,0 +1,8 @@
+program      A     B
+fakultas
+Sains     30.0  35.0
+Sosial    70.0  75.0
+
+program
+A    62.0
+B    43.0

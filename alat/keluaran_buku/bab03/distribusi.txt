@@ -1,0 +1,10 @@
+distribusi                 E[X]  rerata sim   Var(X)  var sim
+Binomial(n=20, p=0.3)     6.000       5.995    4.200    4.215
+Poisson(lambda=4)         4.000       4.016    4.000    3.986
+Normal(165, 7^2)        165.000     165.000   49.000   48.950
+Eksponensial(laju=4)      0.250       0.250    0.062    0.063
+
+P(X = 6)  binomial     = 0.1916
+P(X <= 3) binomial     = 0.1071
+P(158 < T < 172) normal = 0.6827
+kuantil 0.975 normal    = 178.72

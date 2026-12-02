@@ -1,0 +1,11 @@
+proporsi penipuan di data uji: 0.020
+akurasi bila SEMUA ditebak 'aman': 0.980
+
+ ambang  akurasi  presisi  recall    TP    FP    FN
+   0.50    0.980    0.536   0.076    30    26   366
+   0.20    0.975    0.315   0.240    95   207   301
+   0.10    0.957    0.206   0.404   160   615   236
+   0.05    0.917    0.124   0.523   207  1462   189
+AUC: 0.853
+
+setelah prevalensi naik ke 0.095 (ambang 0,1): presisi 0.619, recall 0.246, AUC 0.838

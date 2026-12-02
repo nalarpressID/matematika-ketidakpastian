@@ -1,0 +1,14 @@
+  wilayah  usia  pendapatan
+0    desa    22        4.73
+1    desa    32        4.44
+2    desa    31         NaN
+3    desa    54        7.23
+{'wilayah': 0, 'usia': 0, 'pendapatan': 2}
+  wilayah  pendapatan
+3    desa        7.23
+4    desa        6.38
+7    kota        8.56
+         count  mean  median
+wilayah
+desa         5  5.75    5.96
+kota         1  8.56    8.56

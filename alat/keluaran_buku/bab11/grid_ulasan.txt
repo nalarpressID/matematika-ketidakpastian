@@ -1,0 +1,3 @@
+prior seragam             : rerata posterior 0.833, interval kredibel 95% [0.587, 0.977], P(theta > 0,8) = 0.677
+prior berbasis pengalaman : rerata posterior 0.767, interval kredibel 95% [0.603, 0.897], P(theta > 0,8) = 0.356
+frequentist: MLE 0.900, interval Wald 95% [0.714, 1.086]

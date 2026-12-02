@@ -1,0 +1,5 @@
+rerata populasi = 8.929 juta Rp/bulan
+metode              cakupan IK 95%  lebar rerata
+kasus lengkap                0.031         1.074
+imputasi tunggal             0.785         1.064
+imputasi berganda            0.950         1.455

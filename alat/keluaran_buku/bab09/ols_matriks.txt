@@ -1,0 +1,4 @@
+beta dari rumus : [ 5.757  1.412 -2.003]  se: [0.685 0.091 0.107]
+beta statsmodels: [ 5.757  1.412 -2.003]  se: [0.685 0.091 0.107]
+jejak matriks topi = 3.000 (= banyak parameter)
+X' e = [ 0.  0. -0.]

@@ -1,0 +1,13 @@
+        uts   uas  peringkat_uts  peringkat_uas
+kelas
+K1     70.9  69.6              1              4
+K6     70.9  71.7              2              1
+K2     70.4  69.5              3              5
+K8     70.3  70.0              4              2
+K4     69.4  68.8              5              6
+K3     68.9  68.2              6              7
+K7     68.7  69.8              7              3
+K5     68.2  67.1              8              8
+
+10% teratas UTS: rerata UTS 88.1, rerata UAS 82.7
+10% terbawah UTS: rerata UTS 52.8, rerata UAS 59.7

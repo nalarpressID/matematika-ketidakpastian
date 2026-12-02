@@ -1,0 +1,3 @@
+akurasi CV, seleksi fitur sebelum CV : 0.860
+akurasi CV, seleksi fitur di dalam CV: 0.490
+akurasi tebakan acak                 : 0.500

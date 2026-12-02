@@ -1,0 +1,17 @@
+            Coef.  Std.Err.       t  P>|t|
+Intercept  52.007     1.646  31.591    0.0
+jam         1.776     0.185   9.618    0.0
+R^2 = 0.318, s = 9.38, n = 200
+
+Breusch-Pagan: statistik = 19.52, p = 0.0000
+se(jam) klasik = 0.185, robust HC3 = 0.243
+
+model kuadratik: koef jam^2 = -0.0894 (se 0.0306), R^2 = 0.345
+AIC linear = 1465.0, AIC kuadratik = 1459.1
+
+prediksi model linear:
+      mean  mean_ci_lower  mean_ci_upper  obs_ci_lower  obs_ci_upper
+jam
+5.0   60.9           59.1           62.6          42.3          79.5
+10.0  69.8           68.3           71.2          51.2          88.3
+20.0  87.5           83.0           92.0          68.5         106.6

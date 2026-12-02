@@ -1,0 +1,5 @@
+pola                  Pearson  Spearman
+linear + derau           0.82      0.82
+monoton tak linear       0.86      0.96
+lengkung (U)             0.01      0.04
+satu pencilan            0.13      0.07

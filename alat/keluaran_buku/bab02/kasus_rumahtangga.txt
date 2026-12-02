@@ -1,0 +1,19 @@
+              n  rerata  median    q1    q3
+wilayah
+Jawa        873    1.86    1.63  1.09  2.37
+Kalimantan  193    1.94    1.60  1.14  2.35
+Sumatra     466    1.68    1.43  1.02  2.11
+Sulawesi    237    1.52    1.31  0.87  1.90
+Timur       231    1.35    1.12  0.76  1.61
+
+kota            desa  kota
+pendidikan_krt
+SD              39.5  18.8
+SMP             25.7  19.5
+SMA             28.4  37.6
+PT               6.4  24.1
+
+pendidikan_krt    SD   SMP   SMA    PT
+kota
+desa            1.00  1.17  1.36  1.86
+kota            1.29  1.58  1.79  2.64

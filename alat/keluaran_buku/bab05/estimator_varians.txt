@@ -1,0 +1,4 @@
+penaksir             rerata    bias  varians     MSE
+pembagi n-1 (s^2)     4.006   0.006    7.991   7.992
+pembagi n             3.205  -0.795    5.115   5.747
+pembagi n+1           2.671  -1.329    3.552   5.319

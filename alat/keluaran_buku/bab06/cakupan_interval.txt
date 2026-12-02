@@ -1,0 +1,14 @@
+t_0.975 dengan 14 derajat bebas = 2.145
+interval yang memuat mu: 93 dari 100
+contoh tiga interval pertama:
+  [ 26.84,  36.95]  memuat mu? True
+  [ 26.15,  36.12]  memuat mu? True
+  [ 28.06,  34.71]  memuat mu? True
+
+cakupan dari 100.000 ulangan:
+   n  pakai 1,96   pakai t
+   5       0.878     0.950
+  10       0.919     0.950
+  15       0.929     0.950
+  30       0.941     0.951
+ 100       0.948     0.951

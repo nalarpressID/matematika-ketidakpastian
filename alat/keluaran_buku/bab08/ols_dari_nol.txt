@@ -1,0 +1,4 @@
+rumus tertutup : b0 = 52.557, b1 = 2.337
+np.linalg.lstsq: b0 = 52.557, b1 = 2.337
+jumlah residual = -1.00e-12, jumlah x*residual = -9.13e-12
+s = 5.519, se(b1) = 0.292, R^2 = 0.696

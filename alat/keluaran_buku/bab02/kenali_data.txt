@@ -1,0 +1,23 @@
+(2000, 7)
+                     0      1         2        3
+wilayah           Jawa   Jawa  Sulawesi  Sumatra
+kota              desa   kota      desa     kota
+pendidikan_krt     SMP    SMP        SD       SD
+anggota              2      2         2        2
+pengeluaran_kap  1.031  1.064     0.777    1.253
+pengeluaran_rt   2.062  2.128     1.554    2.506
+luas_rumah        39.0   34.0      50.0     46.0
+
+wilayah                 str
+kota                    str
+pendidikan_krt     category
+anggota               int64
+pengeluaran_kap     float64
+pengeluaran_rt      float64
+luas_rumah          float64
+
+pendidikan_krt
+SD     566
+SMP    446
+SMA    668
+PT     320

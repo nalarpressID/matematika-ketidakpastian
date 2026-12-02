@@ -1,0 +1,4 @@
+metode          temuan  benar  palsu    FDP   daya
+tanpa koreksi      115     73     42  0.365  0.730
+Bonferroni           9      9      0  0.000  0.090
+BH (FDR)            27     26      1  0.037  0.260

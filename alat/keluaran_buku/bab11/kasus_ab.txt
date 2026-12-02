@@ -1,0 +1,8 @@
+konversi A: 8.00%, B: 10.00%
+P(B lebih baik dari A)            = 0.956
+kenaikan relatif: median 24.8%, IK95% [-3.3%, 61.7%]
+P(kenaikan relatif > 10%)         = 0.834
+kerugian harapan bila pilih B     = 0.00021
+kerugian harapan bila pilih A     = 0.02022
+
+uji z dua proporsi: z = 1.71, p (dua arah) = 0.088

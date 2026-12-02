@@ -1,0 +1,5 @@
+konvergen: True, iterasi: 10
+MLE dari nol : shape = 3.049, scale = 1.346, NLL = 323.265
+stats.gamma.fit: shape = 3.049, scale = 1.346
+galat baku (skala log): [0.106 0.117]
+metode momen  : shape = 3.395, scale = 1.209

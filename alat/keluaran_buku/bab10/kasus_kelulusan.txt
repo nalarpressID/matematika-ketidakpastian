@@ -1,0 +1,21 @@
+           koef     se  rasio odds  IK95% bawah  IK95% atas
+ipk1      4.025  0.295      55.988       31.425      99.748
+kerja    -0.904  0.202       0.405        0.273       0.601
+beasiswa  0.810  0.208       2.248        1.496       3.379
+jarak    -0.041  0.011       0.959        0.938       0.981
+
+deviance nol = 1104.2, M0 (ipk1) = 778.2, M penuh = 730.1
+uji rasio likelihood M penuh vs M0: chi2 = 48.2, df = 3, p = 1.98e-10
+
+peluang lulus tepat waktu:
+ ipk1  kerja  beasiswa  jarak  peluang
+  2.8      0         0     10    0.384
+  2.8      1         0     10    0.202
+  3.4      1         1     10    0.864
+
+efek marginal rata-rata (poin peluang):
+          dy/dx  Std. Err.
+ipk1      59.91       1.96
+kerja    -13.45       2.86
+beasiswa  12.06       3.00
+jarak     -0.62       0.16

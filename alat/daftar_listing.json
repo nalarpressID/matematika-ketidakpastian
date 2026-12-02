@@ -1,0 +1,434 @@
+[
+ {
+  "berkas": "bab01/dgp_nilai.py",
+  "judul": "Dua kelas dari proses yang sama, diulang 10.000 kali",
+  "label": "lst:dgp-nilai",
+  "sumber": "bab01-dgp.tex"
+ },
+ {
+  "berkas": "bab01/populasi_sampel.py",
+  "judul": "Mengambil sampel berulang dari populasi buatan",
+  "label": "lst:populasi-sampel",
+  "sumber": "bab01-dgp.tex"
+ },
+ {
+  "berkas": "bab01/bias_seleksi.py",
+  "judul": "Sampel acak sederhana dibandingkan dengan survei daring",
+  "label": "lst:bias-seleksi",
+  "sumber": "bab01-dgp.tex"
+ },
+ {
+  "berkas": "bab01/kasus_kelas.py",
+  "judul": "Peringkat delapan kelas yang sebenarnya setara",
+  "label": "lst:kasus-kelas",
+  "sumber": "bab01-dgp.tex"
+ },
+ {
+  "berkas": "bab02/data_rumahtangga.py",
+  "judul": "Pembangkit data survei rumah tangga sintetis",
+  "label": "lst:data-rt",
+  "sumber": "bab02-deskriptif.tex"
+ },
+ {
+  "berkas": "bab02/kenali_data.py",
+  "judul": "Mengenali struktur data dengan pandas",
+  "label": "lst:kenali-data",
+  "sumber": "bab02-deskriptif.tex"
+ },
+ {
+  "berkas": "bab02/ukuran_pusat.py",
+  "judul": "Ukuran pemusatan dan sebaran, sebelum dan sesudah satu pencilan",
+  "label": "lst:ukuran-pusat",
+  "sumber": "bab02-deskriptif.tex"
+ },
+ {
+  "berkas": "bab02/bentuk_distribusi.py",
+  "judul": "Kuantil, kemencengan, kurtosis, dan ECDF",
+  "label": "lst:bentuk",
+  "sumber": "bab02-deskriptif.tex"
+ },
+ {
+  "berkas": "bab02/hubungan.py",
+  "judul": "Korelasi Pearson dan Spearman pada empat pola",
+  "label": "lst:hubungan",
+  "sumber": "bab02-deskriptif.tex"
+ },
+ {
+  "berkas": "bab02/kasus_rumahtangga.py",
+  "judul": "Ringkasan per kelompok dan tabel silang",
+  "label": "lst:kasus-rt",
+  "sumber": "bab02-deskriptif.tex"
+ },
+ {
+  "berkas": "bab02/simpson.py",
+  "judul": "Paradoks Simpson pada kelulusan tepat waktu",
+  "label": "lst:simpson",
+  "sumber": "bab02-deskriptif.tex"
+ },
+ {
+  "berkas": "bab03/tes_diagnostik.py",
+  "judul": "Peluang sakit bila tes positif, dengan simulasi dan aturan Bayes",
+  "label": "lst:tes-diagnostik",
+  "sumber": "bab03-probabilitas.tex"
+ },
+ {
+  "berkas": "bab03/ulang_tahun.py",
+  "judul": "Masalah hari ulang tahun: eksak dan simulasi",
+  "label": "lst:ulang-tahun",
+  "sumber": "bab03-probabilitas.tex"
+ },
+ {
+  "berkas": "bab03/distribusi.py",
+  "judul": "Empat distribusi: teori dan simulasi",
+  "label": "lst:distribusi",
+  "sumber": "bab03-probabilitas.tex"
+ },
+ {
+  "berkas": "bab03/ekspektasi_mc.py",
+  "judul": "Aturan ekspektasi dan varians, diperiksa dengan Monte Carlo",
+  "label": "lst:ekspektasi-mc",
+  "sumber": "bab03-probabilitas.tex"
+ },
+ {
+  "berkas": "bab03/kasus_antrean.py",
+  "judul": "Kedatangan pasien: simulasi proses Poisson",
+  "label": "lst:kasus-antrean",
+  "sumber": "bab03-probabilitas.tex"
+ },
+ {
+  "berkas": "bab04/galton.py",
+  "judul": "Papan Galton: jumlah pantulan acak",
+  "label": "lst:galton",
+  "sumber": "bab04-sampling.tex"
+ },
+ {
+  "berkas": "bab04/hukum_bilangan_besar.py",
+  "judul": "Hukum bilangan besar pada lemparan dadu",
+  "label": "lst:hukum-bb",
+  "sumber": "bab04-sampling.tex"
+ },
+ {
+  "berkas": "bab04/clt_menceng.py",
+  "judul": "Rerata sampel dari distribusi eksponensial",
+  "label": "lst:clt-menceng",
+  "sumber": "bab04-sampling.tex"
+ },
+ {
+  "berkas": "bab04/ekor_berat.py",
+  "judul": "Rerata berjalan dari distribusi berekor berat",
+  "label": "lst:ekor-berat",
+  "sumber": "bab04-sampling.tex"
+ },
+ {
+  "berkas": "bab04/kasus_survei.py",
+  "judul": "Distribusi sampling proporsi dan margin of error",
+  "label": "lst:kasus-survei",
+  "sumber": "bab04-sampling.tex"
+ },
+ {
+  "berkas": "bab05/estimator_varians.py",
+  "judul": "Bias, varians, dan MSE tiga penaksir varians",
+  "label": "lst:estimator-varians",
+  "sumber": "bab05-mle.tex"
+ },
+ {
+  "berkas": "bab05/penyusutan.py",
+  "judul": "Penyusutan rerata: bias berkurang, varians bertambah",
+  "label": "lst:penyusutan",
+  "sumber": "bab05-mle.tex"
+ },
+ {
+  "berkas": "bab05/likelihood_poisson.py",
+  "judul": "Log-likelihood Poisson dan kelengkungannya",
+  "label": "lst:likelihood-poisson",
+  "sumber": "bab05-mle.tex"
+ },
+ {
+  "berkas": "bab05/mle_numerik.py",
+  "judul": "MLE distribusi gamma dengan optimasi numerik",
+  "label": "lst:mle-numerik",
+  "sumber": "bab05-mle.tex"
+ },
+ {
+  "berkas": "bab05/kasus_lama_rawat.py",
+  "judul": "Tiga model lama rawat inap dan peluang rawat lebih dari seminggu",
+  "label": "lst:kasus-rawat",
+  "sumber": "bab05-mle.tex"
+ },
+ {
+  "berkas": "bab06/cakupan_interval.py",
+  "judul": "Seratus interval kepercayaan dan tingkat cakupannya",
+  "label": "lst:cakupan-interval",
+  "sumber": "bab06-bootstrap.tex"
+ },
+ {
+  "berkas": "bab06/bootstrap_median.py",
+  "judul": "Bootstrap median dari nol dengan NumPy",
+  "label": "lst:bootstrap-median",
+  "sumber": "bab06-bootstrap.tex"
+ },
+ {
+  "berkas": "bab06/cakupan_bootstrap.py",
+  "judul": "Tingkat cakupan interval persentil bootstrap untuk median",
+  "label": "lst:cakupan-bootstrap",
+  "sumber": "bab06-bootstrap.tex"
+ },
+ {
+  "berkas": "bab06/kasus_umkm.py",
+  "judul": "Bootstrap untuk selisih median dan rasio, dengan NumPy dan SciPy",
+  "label": "lst:kasus-umkm",
+  "sumber": "bab06-bootstrap.tex"
+ },
+ {
+  "berkas": "bab06/bootstrap_gagal.py",
+  "judul": "Bootstrap yang gagal: maksimum sampel",
+  "label": "lst:bootstrap-gagal",
+  "sumber": "bab06-bootstrap.tex"
+ },
+ {
+  "berkas": "bab07/permutasi.py",
+  "judul": "Uji permutasi dua kelompok dari nol",
+  "label": "lst:permutasi",
+  "sumber": "bab07-uji-hipotesis.tex"
+ },
+ {
+  "berkas": "bab07/sebaran_p.py",
+  "judul": "Sebaran $p$-value ketika $H_0$ benar dan ketika ada efek",
+  "label": "lst:sebaran-p",
+  "sumber": "bab07-uji-hipotesis.tex"
+ },
+ {
+  "berkas": "bab07/daya.py",
+  "judul": "Daya uji dengan simulasi dan dengan \\py{statsmodels}",
+  "label": "lst:daya",
+  "sumber": "bab07-uji-hipotesis.tex"
+ },
+ {
+  "berkas": "bab07/kasus_belajar.py",
+  "judul": "Analisis lengkap eksperimen metode belajar",
+  "label": "lst:kasus-belajar",
+  "sumber": "bab07-uji-hipotesis.tex"
+ },
+ {
+  "berkas": "bab07/pengujian_berganda.py",
+  "judul": "Bonferroni dan Benjamini--Hochberg pada 1.000 uji",
+  "label": "lst:berganda",
+  "sumber": "bab07-uji-hipotesis.tex"
+ },
+ {
+  "berkas": "bab07/p_hacking.py",
+  "judul": "Simulasi $p$-hacking: positif palsu dari analisis yang lentur",
+  "label": "lst:p-hacking",
+  "sumber": "bab07-uji-hipotesis.tex"
+ },
+ {
+  "berkas": "bab08/ols_dari_nol.py",
+  "judul": "Regresi linear sederhana dari nol",
+  "label": "lst:ols-dari-nol",
+  "sumber": "bab08-regresi-linear.tex"
+ },
+ {
+  "berkas": "bab08/sebaran_koefisien.py",
+  "judul": "Sebaran sampling taksiran kemiringan",
+  "label": "lst:sebaran-koefisien",
+  "sumber": "bab08-regresi-linear.tex"
+ },
+ {
+  "berkas": "bab08/kasus_jam_belajar.py",
+  "judul": "Regresi jam belajar dengan \\py{statsmodels}: diagnostik, galat baku robust, dan prediksi",
+  "label": "lst:kasus-belajar-ols",
+  "sumber": "bab08-regresi-linear.tex"
+ },
+ {
+  "berkas": "bab08/pencilan_berpengaruh.py",
+  "judul": "Satu titik berpengaruh mengubah kesimpulan",
+  "label": "lst:pencilan",
+  "sumber": "bab08-regresi-linear.tex"
+ },
+ {
+  "berkas": "bab08/regresi_ke_rerata.py",
+  "judul": "Regresi ke rerata tanpa perlakuan apa pun",
+  "label": "lst:regresi-rerata",
+  "sumber": "bab08-regresi-linear.tex"
+ },
+ {
+  "berkas": "bab09/les_konfonder.py",
+  "judul": "Konfonder: kemampuan awal memengaruhi les dan nilai",
+  "label": "lst:les-konfonder",
+  "sumber": "bab09-regresi-berganda.tex"
+ },
+ {
+  "berkas": "bab09/tiga_dag.py",
+  "judul": "Mengendalikan konfonder, mediator, dan collider",
+  "label": "lst:tiga-dag",
+  "sumber": "bab09-regresi-berganda.tex"
+ },
+ {
+  "berkas": "bab09/ols_matriks.py",
+  "judul": "OLS berganda dengan aljabar matriks",
+  "label": "lst:ols-matriks",
+  "sumber": "bab09-regresi-berganda.tex"
+ },
+ {
+  "berkas": "bab09/kasus_pendidikan.py",
+  "judul": "Efek les: model bertahap, interaksi, dan VIF",
+  "label": "lst:kasus-pendidikan",
+  "sumber": "bab09-regresi-berganda.tex"
+ },
+ {
+  "berkas": "bab10/lpm_vs_logit.py",
+  "judul": "Model peluang linear dibandingkan dengan regresi logistik",
+  "label": "lst:lpm-logit",
+  "sumber": "bab10-glm.tex"
+ },
+ {
+  "berkas": "bab10/irls.py",
+  "judul": "IRLS dari nol untuk regresi logistik",
+  "label": "lst:irls",
+  "sumber": "bab10-glm.tex"
+ },
+ {
+  "berkas": "bab10/kasus_kelulusan.py",
+  "judul": "Regresi logistik kelulusan: rasio odds, uji rasio likelihood, peluang, dan efek marginal",
+  "label": "lst:kasus-kelulusan",
+  "sumber": "bab10-glm.tex"
+ },
+ {
+  "berkas": "bab10/kasus_kunjungan.py",
+  "judul": "Regresi Poisson dan binomial negatif dengan offset",
+  "label": "lst:kasus-kunjungan",
+  "sumber": "bab10-glm.tex"
+ },
+ {
+  "berkas": "bab10/overdispersi.py",
+  "judul": "Cakupan interval Poisson pada data overdispersi",
+  "label": "lst:overdispersi",
+  "sumber": "bab10-glm.tex"
+ },
+ {
+  "berkas": "bab11/grid_ulasan.py",
+  "judul": "Posterior peluang ulasan positif dengan pendekatan grid",
+  "label": "lst:grid-ulasan",
+  "sumber": "bab11-bayesian.tex"
+ },
+ {
+  "berkas": "bab11/beta_binomial.py",
+  "judul": "Pembaruan konjugat Beta--Binomial dan distribusi prediktif posterior",
+  "label": "lst:beta-binomial",
+  "sumber": "bab11-bayesian.tex"
+ },
+ {
+  "berkas": "bab11/metropolis.py",
+  "judul": "Algoritma Metropolis dari nol untuk laju Poisson",
+  "label": "lst:metropolis",
+  "sumber": "bab11-bayesian.tex"
+ },
+ {
+  "berkas": "bab11/kasus_ab.py",
+  "judul": "Uji A/B Bayesian dengan sampel posterior",
+  "label": "lst:kasus-ab",
+  "sumber": "bab11-bayesian.tex"
+ },
+ {
+  "berkas": "bab11/konvergensi.py",
+  "judul": "Diagnostik rantai: ukuran langkah, ESS, dan $\\topi R$",
+  "label": "lst:konvergensi",
+  "sumber": "bab11-bayesian.tex"
+ },
+ {
+  "berkas": "bab12/overfitting_polinom.py",
+  "judul": "Galat latih dan galat uji polinom berbagai derajat",
+  "label": "lst:polinom",
+  "sumber": "bab12-regularisasi.tex"
+ },
+ {
+  "berkas": "bab12/jalur_koefisien.py",
+  "judul": "Koefisien OLS, Ridge, dan Lasso pada 50 indikator",
+  "label": "lst:jalur",
+  "sumber": "bab12-regularisasi.tex"
+ },
+ {
+  "berkas": "bab12/validasi_silang.py",
+  "judul": "Validasi silang 5-fold dari nol untuk memilih $\\alpha$ Ridge",
+  "label": "lst:validasi-silang",
+  "sumber": "bab12-regularisasi.tex"
+ },
+ {
+  "berkas": "bab12/kasus_panen.py",
+  "judul": "Membandingkan OLS, Ridge, dan Lasso untuk prediksi panen",
+  "label": "lst:kasus-panen",
+  "sumber": "bab12-regularisasi.tex"
+ },
+ {
+  "berkas": "bab12/kebocoran.py",
+  "judul": "Kebocoran melalui seleksi fitur sebelum validasi silang",
+  "label": "lst:kebocoran",
+  "sumber": "bab12-regularisasi.tex"
+ },
+ {
+  "berkas": "bab13/mekanisme_hilang.py",
+  "judul": "Tiga mekanisme data hilang dan biasnya",
+  "label": "lst:mekanisme",
+  "sumber": "bab13-data-nyata.tex"
+ },
+ {
+  "berkas": "bab13/imputasi_berganda.py",
+  "judul": "Cakupan interval setelah imputasi tunggal dan berganda (MAR)",
+  "label": "lst:imputasi-berganda",
+  "sumber": "bab13-data-nyata.tex"
+ },
+ {
+  "berkas": "bab13/pencilan_huber.py",
+  "judul": "OLS dan regresi robust di bawah kontaminasi",
+  "label": "lst:huber",
+  "sumber": "bab13-data-nyata.tex"
+ },
+ {
+  "berkas": "bab13/kasus_survei.py",
+  "judul": "Pembersihan, imputasi berganda, dan aturan Rubin pada data survei",
+  "label": "lst:survei-rt",
+  "sumber": "bab13-data-nyata.tex"
+ },
+ {
+  "berkas": "bab13/kelas_timpang.py",
+  "judul": "Akurasi, presisi, dan recall pada kelas tidak seimbang",
+  "label": "lst:kelas-timpang",
+  "sumber": "bab13-data-nyata.tex"
+ },
+ {
+  "berkas": "bab13/pergeseran.py",
+  "judul": "Galat prediksi ketika sebaran prediktor bergeser",
+  "label": "lst:pergeseran",
+  "sumber": "bab13-data-nyata.tex"
+ },
+ {
+  "berkas": "lampA/dasar.py",
+  "judul": "Variabel, list, dictionary, perulangan, dan fungsi",
+  "label": "lst:py-dasar",
+  "sumber": "lampA-python.tex"
+ },
+ {
+  "berkas": "lampA/numpy_dasar.py",
+  "judul": "Operasi dasar array, indeks boolean, dan broadcasting",
+  "label": "lst:py-numpy",
+  "sumber": "lampA-python.tex"
+ },
+ {
+  "berkas": "lampA/monte_carlo.py",
+  "judul": "Pembangkit acak, perulangan versus vektorisasi",
+  "label": "lst:py-mc",
+  "sumber": "lampA-python.tex"
+ },
+ {
+  "berkas": "lampA/pandas_dasar.py",
+  "judul": "DataFrame, nilai hilang, seleksi, dan pengelompokan",
+  "label": "lst:py-pandas",
+  "sumber": "lampA-python.tex"
+ },
+ {
+  "berkas": "lampA/grafik.py",
+  "judul": "Histogram, diagram pencar, dan boxplot",
+  "label": "lst:py-grafik",
+  "sumber": "lampA-python.tex"
+ }
+]

@@ -1,0 +1,7 @@
+setelah  1 ulasan: Beta(15, 6), rerata 0.714, IK95% [0.509, 0.881]
+setelah  3 ulasan: Beta(16, 7), rerata 0.696, IK95% [0.498, 0.861]
+setelah  5 ulasan: Beta(18, 7), rerata 0.720, IK95% [0.533, 0.874]
+setelah 10 ulasan: Beta(23, 7), rerata 0.767, IK95% [0.603, 0.897]
+P(theta > 0,8) = 0.357
+20 ulasan berikutnya: rerata positif 15.34, P(>= 18 positif) = 0.192
+cek dengan beta-binomial: P(>= 18) = 0.191

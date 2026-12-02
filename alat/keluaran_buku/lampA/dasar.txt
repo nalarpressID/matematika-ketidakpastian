@@ -1,0 +1,2 @@
+rerata = 77.8; Rina: di atas batas
+['di bawah batas', 'di atas batas', 'di atas batas', 'di atas batas']

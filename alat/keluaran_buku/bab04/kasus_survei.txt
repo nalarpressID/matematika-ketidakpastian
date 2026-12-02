@@ -1,0 +1,7 @@
+sd p_topi simulasi 0.0156, rumus sqrt(p(1-p)/n) 0.0156
+margin of error 95%: +/- 3.1 poin persen
+proporsi survei yang intervalnya memuat p: 0.949
+P(survei memberi p_topi >= 0.45): 0.0297
+MoE 3 poin -> n = 1,068
+MoE 2 poin -> n = 2,401
+MoE 1 poin -> n = 9,604

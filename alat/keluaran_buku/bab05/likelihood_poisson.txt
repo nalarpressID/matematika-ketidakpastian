@@ -1,0 +1,5 @@
+data: [ 9  6  7  9  6  8  7 12  5 11  6 10  6  8  7  7  7  3 12 11  7  4  4  5]
+n = 24, jumlah = 177, rerata = 7.375
+lambda yang memaksimumkan log-likelihood (grid): 7.375
+turunan kedua di puncak = -3.254; galat baku = 0.554
+rumus sqrt(lambda/n)    = 0.554

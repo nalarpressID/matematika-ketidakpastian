@@ -1,0 +1,6 @@
+maksimum sampel = 9.892
+proporsi bootstrap yang sama persis dengan maksimum sampel: 0.632
+teori 1 - (1 - 1/n)^n = 0.636
+P(maks sampel = theta) sebenarnya: 0.000
+kuantil 2,5% & 97,5% dari theta - maks (sebenarnya): [0.004 0.703]
+kuantil 2,5% & 97,5% dari maks - maks_boot (bootstrap): [0.    0.273]

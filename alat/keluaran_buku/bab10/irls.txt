@@ -1,0 +1,11 @@
+iterasi 1: log-lik (sebelum update) =  -554.518, perubahan maks = 7.12e+00
+iterasi 2: log-lik (sebelum update) =  -382.620, perubahan maks = 3.09e+00
+iterasi 3: log-lik (sebelum update) =  -366.100, perubahan maks = 1.03e+00
+iterasi 4: log-lik (sebelum update) =  -365.053, perubahan maks = 9.20e-02
+iterasi 5: log-lik (sebelum update) =  -365.046, perubahan maks = 6.58e-04
+iterasi 6: log-lik (sebelum update) =  -365.046, perubahan maks = 3.35e-08
+iterasi 7: log-lik (sebelum update) =  -365.046, perubahan maks = 9.61e-13
+IRLS sendiri: [-11.3279   4.0251  -0.9035   0.81    -0.0414]
+   statsmodels: [-11.3279   4.0251  -0.9035   0.81    -0.0414]
+se sendiri  : [0.8754 0.2947 0.2016 0.2079 0.0113]
+   statsmodels: [0.8754 0.2947 0.2016 0.2079 0.0113]

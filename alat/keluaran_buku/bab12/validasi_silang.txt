@@ -1,0 +1,8 @@
+    alpha   MSE CV  MSE uji
+     0.01    79.90    30.27
+     0.10    69.98    29.84
+     1.00    40.00    26.51
+    10.00    22.81    18.59
+   100.00    26.09    21.17
+  1000.00    29.91    28.82
+alpha pilihan CV = 15.85 (MSE uji 17.94); alpha terbaik menurut data uji = 25.12 (MSE uji 17.92)

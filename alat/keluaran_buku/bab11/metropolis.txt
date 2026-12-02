@@ -1,0 +1,4 @@
+tingkat penerimaan = 0.50
+posterior lambda: rerata 7.337, sd 0.551, IK95% [6.288, 8.464]
+grid           : rerata 7.342, sd 0.547
+MLE (Bab 5)    : 7.375, galat baku 0.554

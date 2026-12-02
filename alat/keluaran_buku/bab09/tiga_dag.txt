@@ -1,0 +1,4 @@
+konfonder : tanpa Z 2.00 | dengan Z 1.00 | efek total 1
+mediator  : tanpa M 1.30 | dengan M 0.49 | efek total 1,3
+collider  : tanpa C -0.01 | dengan C -0.51 | efek total 0
+            korelasi X,Y seluruh data -0.01 | hanya C > 1,5 -0.36

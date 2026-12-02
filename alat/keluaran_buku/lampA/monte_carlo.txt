@@ -1,0 +1,3 @@
+[62.07 72.41 51.04] ['A' 'B' 'B' 'B' 'C'] [2 1 3 0 4]
+perulangan: 0.1663   vektor: 0.1664   eksak: 0.1667
+cara vektor lebih dari 10 kali lebih cepat: True

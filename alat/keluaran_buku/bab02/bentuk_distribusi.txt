@@ -1,0 +1,8 @@
+kuantil 10/25/50/75/90 : [0.712 1.008 1.457 2.187 3.066]
+kemencengan (skewness) : 1.79
+kurtosis berlebih      : 5.53
+setelah log: skewness 0.03, kurtosis -0.22
+proporsi di atas rerata: 0.388
+F_n(1 juta) = 0.248
+F_n(2 juta) = 0.700
+F_n(3 juta) = 0.892

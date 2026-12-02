@@ -1,0 +1,3 @@
+rerata lama = 70.18, rerata baru = 74.27, selisih = 4.09
+p-value permutasi (dua arah) = 0.1268
+uji t Welch: t = 1.540, df = 48.0, p = 0.1301

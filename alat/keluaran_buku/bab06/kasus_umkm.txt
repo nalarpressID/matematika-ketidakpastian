@@ -1,0 +1,12 @@
+        omzet  laba
+daring
+False   17.42  4.31
+True    22.93  4.53
+n daring = 46, n luring = 34
+
+selisih median laba = 0.21
+  interval persentil 95%: [-1.42  1.91]
+
+margin agregat = 0.2032
+  percentile: [0.1817, 0.2277], se = 0.0118
+  BCa       : [0.1848, 0.2333], se = 0.0118

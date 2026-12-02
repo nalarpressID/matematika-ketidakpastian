@@ -1,0 +1,4 @@
+P(positif)            simulasi 0.1086
+P(sakit | positif)    simulasi 0.0878
+P(sehat | negatif)    simulasi 0.9994
+P(sakit | positif)    Bayes    0.0876

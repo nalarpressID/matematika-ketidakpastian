@@ -1,0 +1,10 @@
+n = 1800, rerata = 21.23, varians = 228.35
+Poisson: dispersi (Pearson chi2 / df) = 6.27
+binomial negatif: alpha (MLE) = 0.244
+
+            Poisson     se       NB     se  rasio laju
+Intercept    -0.604  0.009   -0.589  0.022       0.555
+senin         0.316  0.013    0.315  0.035       1.370
+hujan         0.240  0.010    0.226  0.026       1.253
+desa         -0.288  0.010   -0.300  0.026       0.741
+AIC Poisson = 19228, AIC binomial negatif = 13318

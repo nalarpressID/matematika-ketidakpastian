@@ -1,0 +1,8 @@
+model peluang linear: lulus = -1.394 + 0.642 ipk1
+regresi logistik    : logit = -11.426 + 3.875 ipk1
+  IPK 1.8: linear -0.238   logistik 0.012
+  IPK 2.5: linear  0.211   logistik 0.149
+  IPK 3.0: linear  0.532   logistik 0.549
+  IPK 3.5: linear  0.853   logistik 0.894
+  IPK 4.0: linear  1.174   logistik 0.983
+prediksi linear di luar [0, 1]: 9.2%

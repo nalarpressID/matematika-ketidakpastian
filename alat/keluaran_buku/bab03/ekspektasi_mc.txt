@@ -1,0 +1,6 @@
+E[X + Y]       simulasi  0.297   teori  0.300
+Var(X + Y)     simulasi 17.713   teori 17.800
+Var(X) + Var(Y)          12.948   (salah bila X, Y berkorelasi)
+Cov(X, Y)      simulasi  2.382   teori  2.400
+Var(X - Y)     simulasi  8.184   teori  8.200
+E[X^2] = 3.993, sedangkan (E[X])^2 = 0.010
