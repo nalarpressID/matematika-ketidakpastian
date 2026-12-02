@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Bila kode ini membantu pengajaran atau penelitian Anda, mohon kutip bukunya."
+title: "Matematika Ketidakpastian: Kode Pendamping Buku"
+type: software
+authors:
+  - family-names: Muda
+    given-names: Yuslenita
+    affiliation: "Fakultas Sains dan Teknologi, UIN Sultan Syarif Kasim Riau"
+  - family-names: Desvina
+    given-names: Ari Pani
+    affiliation: "Fakultas Sains dan Teknologi, UIN Sultan Syarif Kasim Riau"
+license: MIT
+repository-code: "https://github.com/nalarpressID/matematika-ketidakpastian"
+doi: 10.5281/zenodo.24750650
+version: 1.0.0
+date-released: 2026-12-02
+keywords:
+  - statistika
+  - probabilitas
+  - inferensi statistik
+  - Python
+preferred-citation:
+  type: book
+  title: "Matematika Ketidakpastian: Dari Probabilitas ke Inferensi dan Pemodelan Statistik"
+  authors:
+    - family-names: Muda
+      given-names: Yuslenita
+    - family-names: Desvina
+      given-names: Ari Pani
+  publisher:
+    name: Nalar Press Indonesia
+  year: 2026

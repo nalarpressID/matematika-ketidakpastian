@@ -1,5 +1,8 @@
 # Matematika Ketidakpastian: Kode Pendamping Buku
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24750650.svg)](https://doi.org/10.5281/zenodo.24750650)
+[![Lisensi: MIT](https://img.shields.io/badge/Lisensi-MIT-blue.svg)](LICENSE)
+
 Kode Python dan notebook pendamping untuk buku
 
 > **Matematika Ketidakpastian: Dari Probabilitas ke Inferensi dan Pemodelan Statistik**
@@ -202,6 +205,19 @@ Bila kode ini membantu pengajaran atau penelitian Anda, mohon kutip bukunya:
   title     = {Matematika Ketidakpastian: Dari Probabilitas ke Inferensi dan Pemodelan Statistik},
   publisher = {Nalar Press Indonesia},
   year      = {2026}
+}
+```
+
+Untuk merujuk kodenya secara khusus, gunakan DOI arsip Zenodo:
+
+```bibtex
+@software{muda2026ketidakpastian_kode,
+  author    = {Muda, Yuslenita and Desvina, Ari Pani},
+  title     = {Matematika Ketidakpastian: Kode Pendamping Buku},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24750650},
+  url       = {https://doi.org/10.5281/zenodo.24750650}
 }
 ```
 

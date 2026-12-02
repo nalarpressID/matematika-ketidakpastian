@@ -1,0 +1,13 @@
+{
+  "title": "Matematika Ketidakpastian: Kode Pendamping Buku",
+  "description": "Kode Python dan notebook pendamping buku <i>Matematika Ketidakpastian: Dari Probabilitas ke Inferensi dan Pemodelan Statistik</i> (Nalar Press Indonesia, 2026). Berisi program per bab (Bab 1–13 dan Lampiran A) dengan benih acak tetap, sehingga keluarannya sama persis dengan yang tercetak di buku.",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Muda, Yuslenita", "affiliation": "Fakultas Sains dan Teknologi, UIN Sultan Syarif Kasim Riau"},
+    {"name": "Desvina, Ari Pani", "affiliation": "Fakultas Sains dan Teknologi, UIN Sultan Syarif Kasim Riau"}
+  ],
+  "license": "MIT",
+  "language": "ind",
+  "keywords": ["statistika", "probabilitas", "inferensi statistik", "Python", "simulasi Monte Carlo", "bootstrap", "regresi", "inferensi Bayesian", "buku ajar"],
+  "related_identifiers": []
+}
